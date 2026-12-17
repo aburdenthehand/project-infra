@@ -13,7 +13,7 @@ RUN dnf update -y && \
       nodejs npm python3-pip ruby ruby-devel rubygems rubygems-devel \
       rubygem-bundler rubygem-json rubygem-nenv rubygem-rake && \
     alternatives --install /usr/bin/python python /usr/bin/python3 1 && \
-    npm install -g markdownlint-cli@0.40 yaspeller@10.0.1 && \
+    npm install -g markdownlint-cli@0.40 yaspeller@10.0.1 cspell@10.7.0 && \
     cd /src && bundle install && bundle update && cd && \
     pip install --upgrade pip && \
     pip install --no-cache-dir mkdocs mkdocs-awesome-nav mkdocs-htmlproofer-plugin && \
