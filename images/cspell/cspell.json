@@ -50,6 +50,10 @@
     {
       "name": "words-with-digits",
       "pattern": "/\\b\\w*\\d\\w*\\b/g"
+    },
+    {
+      "name": "bold-initials",
+      "pattern": "/\\*\\*\\p{L}\\*\\*\\p{L}+/gu"
     }
   ],
   "ignoreRegExpList": [
@@ -59,6 +63,7 @@
     "ignored-html-elements",
     "html-tags",
     "liquid",
-    "words-with-digits"
+    "words-with-digits",
+    "bold-initials"
   ]
 }

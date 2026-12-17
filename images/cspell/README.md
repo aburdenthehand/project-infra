@@ -8,8 +8,8 @@ to spell check the documentation repositories.
   `kubevirt/user-guide` (via `make check_spelling`).
 - `cspell.json`: shared settings downloaded by `make check_spelling` in
   `kubevirt/user-guide`. Only Markdown and HTML files are checked; code
-  blocks, inline code, HTML tags, Liquid tags, URLs and words containing
-  digits are ignored.
+  blocks, inline code, HTML tags, Liquid tags, URLs, words containing
+  digits and bold initials such as `**N**ame` are ignored.
 
 cspell is installed in the `kubevirt-kubevirt.github.io` and
 `kubevirt-user-guide` images.
